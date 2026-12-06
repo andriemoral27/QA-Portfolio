@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from './pom/login.page';
-import { AddToCartPage } from './pom/addcart.page';
+import { LoginPage } from './pages/login.page';
+import { AddToCartPage } from './pages/addcart.page';
 
 test.describe('Add and remove items in cart', () => {
   let addCart: AddToCartPage;
