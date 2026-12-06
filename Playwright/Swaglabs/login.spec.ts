@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from './pom/login.page';
+import { LoginPage } from './pages/login.page';
 
 test('Login page verification', async ({ page }) => {
   const loginPage = new LoginPage(page);
