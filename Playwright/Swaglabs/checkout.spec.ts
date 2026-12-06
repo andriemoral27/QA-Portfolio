@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from './pom/login.page';
-import { AddToCartPage } from './pom/addcart.page';
-import { CheckoutPage } from './pom/checkout.page';
+import { LoginPage } from './pages/login.page';
+import { AddToCartPage } from './pages/addcart.page';
+import { CheckoutPage } from './pages/checkout.page';
 
 test.describe('Checkout Process', () => {
   let checkoutPage: CheckoutPage;
