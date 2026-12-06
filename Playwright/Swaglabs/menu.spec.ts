@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from './pom/login.page';
-import { AddToCartPage } from './pom/addcart.page';
-import { MenuPage } from './pom/menu.page';
+import { LoginPage } from './pages/login.page';
+import { AddToCartPage } from './pages/addcart.page';
+import { MenuPage } from './pages/menu.page';
 
 test.describe('Burger Menu Navigation', () => {
   let menuPage: MenuPage;
