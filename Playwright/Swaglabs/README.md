@@ -13,19 +13,3 @@ This project automates key user journeys across the Swag Labs storefront to veri
 * **Shopping Cart (`addcart.spec.ts`):** Tests adding items to the cart and cart state updates.
 * **Checkout Flow (`checkout.spec.ts`):** Automates checkout steps and order flow verification[cite: 1].
 * **Navigation Menu (`menu.spec.ts`):** Checks sidebar/menu actions and navigation behavior[cite: 1].
-
-## Project Structure
-
-```text
-swag-labs/
-├── pom/
-│   ├── addcart.page.ts     # Page object for cart interactions
-│   ├── checkout.page.ts    # Page object for checkout steps
-│   ├── login.page.ts       # Page object for login form & actions
-│   ├── menu.page.ts        # Page object for navigation menu
-│   └── sort.page.ts        # Page object for product sorting controls
-├── addcart.spec.ts         # Cart test specifications
-├── checkout.spec.ts        # Checkout test specifications
-├── login.spec.ts           # Login test specifications
-├── menu.spec.ts            # Menu test specifications
-└── sort.spec.ts            # Sorting test specifications
