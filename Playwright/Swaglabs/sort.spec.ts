@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from './pom/login.page';
-import { SortItem } from './pom/sort.page';
+import { LoginPage } from './pages/login.page';
+import { SortItem } from './pages/sort.page';
 
 test.describe('Sort inventory items', () => {
   let sortItem: SortItem;
