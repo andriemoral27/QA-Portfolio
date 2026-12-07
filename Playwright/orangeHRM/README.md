@@ -14,15 +14,3 @@ Written in **TypeScript** with [Playwright](https://playwright.dev/) using the *
 | `my-info.spec.ts` | "My Info" page — updating personal details and verifying persistence after reload |
 | `header.page.ts` | Shared header elements (profile menu, logout) — used across specs |
 
-## Running the Tests
-
-```bash
-npm install
-npx playwright install
-npx playwright test
-```
-
-## Notes
-
-- Demo credentials used: `Admin` / `admin123`.
-- Tests run against the public demo instance, so results depend on site availability and demo data state.
