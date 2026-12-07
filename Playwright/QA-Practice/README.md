@@ -16,15 +16,3 @@ Written in **TypeScript** with [Playwright](https://playwright.dev/).
 | `select.spec.ts` | Dropdown select elements |
 | `textarea.spec.ts` | Multi-line text area input |
 
-## Running the Tests
-
-```bash
-npm install
-npx playwright install
-npx playwright test
-```
-
-## Notes
-
-- Tests target live public pages, so they depend on site availability.
-- Dialog tests use Playwright's `page.on('dialog')` handler to accept or dismiss browser popups.
